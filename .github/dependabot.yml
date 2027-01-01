@@ -20,3 +20,8 @@ updates:
     groups:
       patch-minor:
         update-types: ["patch", "minor"]
+    ignore:
+      # @astrojs/markdown-satteri still requires satteri ^0.11.7; a second
+      # version breaks `astro check`. Remove once it supports 0.12.
+      - dependency-name: "satteri"
+        versions: ["0.12.x"]
